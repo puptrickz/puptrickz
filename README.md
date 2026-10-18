@@ -1,6 +1,5 @@
 <div align="center">
 
-  ![](https://komarev.com/ghpvc/?username=puptrickz&color=46325c&label=beaten_up)
 
 
 
