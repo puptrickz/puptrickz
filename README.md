@@ -31,11 +31,15 @@
 <img width="490" height="300" alt="tumblr_2a0abf05c5e137653e1a18996c4bfddb_9098867c_1280 (1)" src="https://github.com/user-attachments/assets/00ac1ba3-b60c-4fb3-b6a9-68af823cbe88" />
 
   ㅤㅤ   
-<img width="90" height="90" alt="tumblr_ab9cbc74bf6de34157640735b54679e1_5af578b9_1280 (1)" src="https://github.com/user-attachments/assets/0bdbc936-a6c4-48cd-992a-c04a013109f3"/> ㅤㅤ     ╋━ ㅤㅤ    <a href="https://animalcorpsrinmyfridge.straw.page/">
+ㅤ<a href="https://pronouns.cc/@cyberbat">
+  <img width="90" height="90" alt="tumblr_ab9cbc74bf6de34157640735b54679e1_5af578b9_1280 (1)" src="https://github.com/user-attachments/assets/0bdbc936-a6c4-48cd-992a-c04a013109f3">
+</a>ㅤ     ╋━ ㅤㅤ    <a href="https://animalcorpsrinmyfridge.straw.page/">
   <img width="90" height="90" alt="tumblr_ab9cbc74bf6de34157640735b54679e1_5af578b9_1280 (1)" src="https://github.com/user-attachments/assets/0bdbc936-a6c4-48cd-992a-c04a013109f3">
 </a>   ㅤㅤ   ╋━  ㅤㅤ    <a href="https://rentry.co/machersguts">
   <img  width="90" height="90" alt="tumblr_f57fc2613241b2c174a68fcf2dbd341f_a7cdef90_1280" src="https://github.com/user-attachments/assets/fba71ffd-8baa-4e77-b597-514d32705422">
 </a>
+
+
 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31gp774jcfsss6rfosti47ts25na&cover_image=true&theme=novatorem&show_offline=false&background_color=3e284d&interchange=false&profanity=false&hide_remaster=false&bar_color=b690d0&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
