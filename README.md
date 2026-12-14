@@ -32,7 +32,7 @@
 
   ㅤㅤ   
 ㅤ<a href="https://pronouns.cc/@cyberbat">
-  <img width="90" height="90" alt="tumblr_ab9cbc74bf6de34157640735b54679e1_5af578b9_1280 (1)" src="https://github.com/user-attachments/assets/0bdbc936-a6c4-48cd-992a-c04a013109f3">
+  <img width="90" height="90" alt="tumblr_5cf85d9ceccff1e5c666bfc043f3de7b_b549a71f_1280" src="https://github.com/user-attachments/assets/5aeba4a2-efd1-4b25-b030-64dcee5e7fd8">
 </a>ㅤ     ╋━ ㅤㅤ    <a href="https://animalcorpsrinmyfridge.straw.page/">
   <img width="90" height="90" alt="tumblr_ab9cbc74bf6de34157640735b54679e1_5af578b9_1280 (1)" src="https://github.com/user-attachments/assets/0bdbc936-a6c4-48cd-992a-c04a013109f3">
 </a>   ㅤㅤ   ╋━  ㅤㅤ    <a href="https://rentry.co/machersguts">
