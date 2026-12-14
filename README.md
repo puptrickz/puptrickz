@@ -31,9 +31,11 @@
 <img width="490" height="300" alt="tumblr_2a0abf05c5e137653e1a18996c4bfddb_9098867c_1280 (1)" src="https://github.com/user-attachments/assets/00ac1ba3-b60c-4fb3-b6a9-68af823cbe88" />
 
   ㅤㅤ   
-<img width="90" height="90" alt="tumblr_ab9cbc74bf6de34157640735b54679e1_5af578b9_1280 (1)" src="https://github.com/user-attachments/assets/0bdbc936-a6c4-48cd-992a-c04a013109f3" />(https://animalcorpsrinmyfridge.straw.page/)  ㅤㅤ     ╋━ ㅤㅤ    <img width="90" height="90" alt="tumblr_5cf85d9ceccff1e5c666bfc043f3de7b_b549a71f_1280" src="https://github.com/user-attachments/assets/6d26a013-323f-493f-9d60-0ae5458989ba" />   ㅤㅤ   ╋━  ㅤㅤ    <img width="90" height="90" alt="tumblr_f57fc2613241b2c174a68fcf2dbd341f_a7cdef90_1280" src="https://github.com/user-attachments/assets/fba71ffd-8baa-4e77-b597-514d32705422" />
+<img width="90" height="90" alt="tumblr_ab9cbc74bf6de34157640735b54679e1_5af578b9_1280 (1)" src="https://github.com/user-attachments/assets/0bdbc936-a6c4-48cd-992a-c04a013109f3"/> ㅤㅤ     ╋━ ㅤㅤ    <img width="90" height="90" alt="tumblr_5cf85d9ceccff1e5c666bfc043f3de7b_b549a71f_1280" src="https://github.com/user-attachments/assets/6d26a013-323f-493f-9d60-0ae5458989ba" />   ㅤㅤ   ╋━  ㅤㅤ    <img width="90" height="90" alt="tumblr_f57fc2613241b2c174a68fcf2dbd341f_a7cdef90_1280" src="https://github.com/user-attachments/assets/fba71ffd-8baa-4e77-b597-514d32705422" />
 
 
-
+<a href="https://animalcorpsrinmyfridge.straw.page/">
+  <img width="90" height="90" alt="tumblr_ab9cbc74bf6de34157640735b54679e1_5af578b9_1280 (1)" src="https://github.com/user-attachments/assets/0bdbc936-a6c4-48cd-992a-c04a013109f3">
+</a>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31gp774jcfsss6rfosti47ts25na&cover_image=true&theme=novatorem&show_offline=false&background_color=3e284d&interchange=false&profanity=false&hide_remaster=false&bar_color=b690d0&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
